@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register</title>
+</head>
+<body>
+
+<h2>Sign Up</h2>
+
+<form th:action="@{/register}" method="post">
+
+    Username:
+    <input type="text" name="username" required>
+
+    Password:
+    <input type="password" name="password" required>
+
+    Role:
+    <select name="role">
+        <option value="USER">USER</option>
+        <option value="ADMIN">ADMIN</option>
+    </select>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
